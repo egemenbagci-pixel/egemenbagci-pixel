@@ -19,8 +19,8 @@ Kodlama dilleri ve araçlar konusunda kendimi sürekli geliştiriyorum:
 - 🚀 **Öğreniyorum:** [Pyhton kullanarak ML ve veri analizi].
 
 ### 🚀 Öne Çıkan Projelerim
-* **[Movie Tracker](https://github.com/egemen-bagci/proje-adi):** Veri görselleştirme ve PDF raporlama özellikli kapsamlı film takip uygulaması.
-* **[Solar System Portfolio](https://github.com/egemenbagci-pixel/my-space-portfolio):** Three.js ile geliştirilmiş 3D interaktif portfolyo.
+* **[Cinelog](https://github.com/egemenbagci-pixel/cinelog-app):** Veri görselleştirme ve PDF raporlama özellikli kapsamlı film takip uygulaması.
+* **[My Space Portfolio](https://github.com/egemenbagci-pixel/my-space-portfolio):** Three.js ile geliştirilmiş 3D interaktif portfolyo.
 
 ## 🔗 İletişim & Sosyal
 [www.linkedin.com/in/egemen-bağcı-7b546b356] | [https://my-space-portfolio-zeta.vercel.app/]
