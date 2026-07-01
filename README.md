@@ -20,7 +20,7 @@ Kodlama dilleri ve araçlar konusunda kendimi sürekli geliştiriyorum:
 
 ### 🚀 Öne Çıkan Projelerim
 * **[Movie Tracker](https://github.com/egemen-bagci/proje-adi):** Veri görselleştirme ve PDF raporlama özellikli kapsamlı film takip uygulaması.
-* **[Solar System Portfolio](https://github.com/egmeenbagci-pixel/my-space-portfolio):** Three.js ile geliştirilmiş 3D interaktif portfolyo.
+* **[Solar System Portfolio](https://github.com/egemenbagci-pixel/my-space-portfolio):** Three.js ile geliştirilmiş 3D interaktif portfolyo.
 
 ## 🔗 İletişim & Sosyal
 [www.linkedin.com/in/egemen-bağcı-7b546b356] | [https://my-space-portfolio-zeta.vercel.app/]
